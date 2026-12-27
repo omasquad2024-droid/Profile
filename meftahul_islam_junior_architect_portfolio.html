@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meftahul Islam — Junior Architect. A sample architectural portfolio featuring conceptual residential, commercial and interior design projects.">
+  <meta name="theme-color" content="#f4f2ed">
+  <title>Meftahul Islam — Junior Architect & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f4f2ed;--ink:#20211e;--muted:#77776f;--line:#d9d6ce;--accent:#a65e43;--white:#fffefa;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}.eyebrow{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}.muted{color:var(--muted)}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 11px;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#55564f}
+    header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;background:rgba(244,242,237,.92);backdrop-filter:blur(14px);z-index:10}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font:17px var(--serif);letter-spacing:-.02em}.brand span{color:var(--accent)}nav{display:flex;gap:27px;align-items:center}nav a{font-size:12px;color:#575850}nav a:hover{color:var(--accent)}.nav-cta{border:1px solid var(--ink);padding:10px 15px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+    .hero{padding:82px 0 70px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}.hero h1{font-size:clamp(52px,7vw,92px);line-height:.99;margin:19px 0 24px;max-width:680px}.hero h1 em{color:var(--accent);font-weight:400}.intro{max-width:490px;color:#66675f;font-size:15px;line-height:1.9}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 18px;background:var(--ink);color:white;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}.btn:hover{background:var(--accent);border-color:var(--accent)}.btn.secondary{background:transparent;color:var(--ink)}.hero-image{position:relative}.hero-image img{height:510px;object-position:center 48%;filter:saturate(.75)}.image-note{position:absolute;bottom:-17px;left:-24px;background:var(--white);padding:14px 18px;border:1px solid var(--line);font:10px var(--mono);letter-spacing:.06em}.hero-index{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:54px;padding-top:17px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+    section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-head h2{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:9px 0 0}.section-head p{max-width:350px;color:var(--muted);font-size:13px;margin:0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.about-photo img{height:440px}.about-copy h3{font:32px/1.25 var(--serif);font-weight:400;margin:0 0 22px}.about-copy p{font-size:14px;color:#686960;line-height:1.9}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}.stat strong{display:block;font:32px var(--serif);font-weight:400}.stat span{font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:42px 24px}.project:nth-child(2){margin-top:75px}.project:nth-child(3){margin-top:-35px}.project-img{overflow:hidden;background:#e5e1d8}.project-img img{height:360px;transition:transform .7s;filter:saturate(.78)}.project:hover img{transform:scale(1.035)}.project-meta{display:flex;justify-content:space-between;gap:12px;margin:15px 0 6px;font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.project h3{font:27px var(--serif);font-weight:400;margin:0}.project p{font-size:12px;color:var(--muted);max-width:430px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{padding:27px 25px;min-height:180px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.service .num{font:10px var(--mono);color:var(--accent)}.service h3{font:24px var(--serif);font-weight:400;margin:22px 0 8px}.service p{font-size:12px;color:var(--muted);margin:0}
+    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.skill-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}.skill{border-bottom:1px solid var(--line);padding:12px 0;display:flex;justify-content:space-between;font-size:13px}.skill span:last-child{font:10px var(--mono);color:var(--muted)}
+    .timeline{border-top:1px solid var(--line)}.timeline-item{display:grid;grid-template-columns:180px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--line)}.timeline-date{font:10px var(--mono);letter-spacing:.08em;color:var(--accent)}.timeline-item h3{font:24px var(--serif);font-weight:400;margin:0}.timeline-item p{font-size:13px;color:var(--muted);margin:7px 0 0}
+    .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:12px}.gallery img{height:250px}.gallery img:first-child{height:100%;min-height:250px}.gallery div:last-child img{height:119px}.gallery div:last-child img+img{margin-top:12px}
+    .contact{background:#242520;color:#f4f2ed;padding:84px 0}.contact .eyebrow{color:#d89a7d}.contact h2{font:clamp(42px,6vw,72px)/1.05 var(--serif);font-weight:400;max-width:720px;margin:14px 0 22px}.contact p{color:#b9b9ae;max-width:490px;font-size:14px}.contact-grid{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact-links{display:grid;gap:12px;margin-top:28px}.contact-links a{font:12px var(--mono);color:#eee8dc;border-bottom:1px solid #55564f;padding-bottom:10px;width:min(360px,100%)}.contact .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}footer{padding:22px 0;background:#242520;color:#aaa99f;border-top:1px solid #45463f;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}.footer-row{display:flex;justify-content:space-between;gap:20px}
+    .sample-banner{position:fixed;right:18px;bottom:18px;z-index:20;background:#fffefa;border:1px solid var(--line);box-shadow:0 8px 30px #00000012;padding:10px 14px;font:10px var(--mono);letter-spacing:.04em;color:#5d5e56}.sample-banner b{color:var(--accent)}
+    @media(max-width:800px){.wrap{width:min(100% - 32px,600px)}nav{gap:13px}nav a:not(.nav-cta){display:none}.hero{padding:55px 0}.hero-grid,.about-grid,.skills-grid{grid-template-columns:1fr;gap:38px}.hero-image img{height:390px}.hero-index{margin-top:42px}.about-photo img{height:340px}.projects{gap:32px 16px}.project-img img{height:270px}.project:nth-child(2),.project:nth-child(3){margin:0}.services-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{grid-column:span 2;height:260px}.contact-grid{display:block}.contact-grid>.btn{margin-top:30px}}
+    @media(max-width:520px){.hero h1{font-size:54px}.section-head{display:block}.section-head p{margin-top:17px}.projects{grid-template-columns:1fr}.project-img img{height:300px}.services-grid{grid-template-columns:1fr}.service{min-height:145px}.skill-list{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}.gallery img:first-child{height:220px}.footer-row{display:block}.footer-row span{display:block;margin-top:8px}.sample-banner{left:10px;right:10px;text-align:center;bottom:10px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Meftahul <span>Islam.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#work">Selected work</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Get in touch ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Architecture · Spatial design · Visualization</div>
+        <h1>Designing spaces with <em>purpose.</em></h1>
+        <p class="intro">I’m Meftahul Islam, a junior architect focused on thoughtful spaces, clear planning and material-led design. I explore the relationship between people, place and the built environment.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#work">Explore selected work <span>↗</span></a>
+          <a class="btn secondary" href="#contact">Contact me <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1400&q=85" alt="Contemporary architectural building with sculptural white facade">
+        <div class="image-note">01 / FORM, LIGHT & MATERIAL</div>
+      </div>
+    </div>
+    <div class="hero-index"><span>Junior architect · Portfolio 2026</span><span>Dhaka, Bangladesh · Available for opportunities</span></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 — Profile</div><h2 class="serif">A little about<br>my approach.</h2></div><p>Architecture is more than making buildings. It is about shaping everyday experiences through context, proportion and detail.</p></div>
+      <div class="about-grid">
+        <div class="about-photo"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Calm contemporary interior with natural light and warm materials"></div>
+        <div class="about-copy">
+          <h3>Curious by nature. Detail-oriented by design.</h3>
+          <p>I am an emerging design professional interested in creating functional, inclusive and visually balanced environments. My process begins with understanding the brief, site and users, then translating those observations into clear concepts and carefully developed drawings.</p>
+          <p>I enjoy working across the design process—from early sketches and space planning to 2D documentation, 3D modelling and presentation. I value collaboration, continuous learning and the practical craft behind good architecture.</p>
+          <div class="stats">
+            <div class="stat"><strong>03+</strong><span>Sample years of study</span></div>
+            <div class="stat"><strong>08</strong><span>Concept projects</span></div>
+            <div class="stat"><strong>06</strong><span>Design tools</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">02 — Selected work</div><h2 class="serif">Ideas made<br>spatial.</h2></div><p>A selection of illustrative academic and conceptual projects. Project descriptions and visuals are portfolio placeholders, not claims of completed commissions.</p></div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-img"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Modern minimalist residence surrounded by landscaped garden"></div>
+          <div class="project-meta"><span>01 / Residential</span><span>Concept · 2026</span></div>
+          <h3>Courtyard House</h3><p>A compact family home concept organized around a planted courtyard to bring daylight, privacy and cross-ventilation into daily living.</p>
+        </article>
+        <article class="project">
+          <div class="project-img"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Warm contemporary interior with timber, neutral materials and furniture"></div>
+          <div class="project-meta"><span>02 / Interior</span><span>Studio exercise · 2025</span></div>
+          <h3>Quiet Living</h3><p>An interior study exploring a restrained palette, layered lighting and flexible furniture for a small urban apartment.</p>
+        </article>
+        <article class="project">
+          <div class="project-img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85" alt="Modern glass and steel commercial building viewed from below"></div>
+          <div class="project-meta"><span>03 / Commercial</span><span>Concept · 2025</span></div>
+          <h3>Urban Work Hub</h3><p>A mixed-use workplace proposal with shared ground-floor functions, shaded circulation and adaptable office spaces.</p>
+        </article>
+        <article class="project">
+          <div class="project-img"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85" alt="Architectural facade detail showing geometry and light"></div>
+          <div class="project-meta"><span>04 / Pavilion</span><span>Design study · 2024</span></div>
+          <h3>Light Pavilion</h3><p>A small public pavilion exploring filtered daylight, repetitive structure and a welcoming threshold between landscape and built form.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">03 — Capabilities</div><h2 class="serif">Ways I can<br>contribute.</h2></div><p>Entry-level architectural support for design teams, studios and small project briefs, with appropriate supervision where required.</p></div>
+      <div class="services-grid">
+        <div class="service"><span class="num">01 / DESIGN</span><h3>Concept development</h3><p>Preliminary ideas, mood boards, precedent studies and design presentations.</p></div>
+        <div class="service"><span class="num">02 / PLANNING</span><h3>Space planning</h3><p>Early layout options, adjacency studies and functional space organization.</p></div>
+        <div class="service"><span class="num">03 / DRAWING</span><h3>2D drafting</h3><p>Drafting support for plans, elevations, sections and drawing set updates.</p></div>
+        <div class="service"><span class="num">04 / 3D</span><h3>3D modelling</h3><p>Basic architectural massing, model development and design visualization.</p></div>
+        <div class="service"><span class="num">05 / INTERIOR</span><h3>Interior studies</h3><p>Furniture layouts, finish direction and simple interior concept boards.</p></div>
+        <div class="service"><span class="num">06 / PRESENTATION</span><h3>Visual communication</h3><p>Diagrams, boards and clear graphic layouts for design reviews.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">04 — Toolkit</div><h2 class="serif">Tools &<br>competencies.</h2></div><p>Software and capabilities shown below are example profile entries. Replace them with your actual proficiency before publishing.</p></div>
+      <div class="skills-grid">
+        <div><div class="eyebrow">Software</div><div class="skill-list">
+          <div class="skill"><span>AutoCAD</span><span>Working</span></div><div class="skill"><span>SketchUp</span><span>Working</span></div>
+          <div class="skill"><span>Revit</span><span>Basic</span></div><div class="skill"><span>Adobe Photoshop</span><span>Working</span></div>
+          <div class="skill"><span>Lumion</span><span>Basic</span></div><div class="skill"><span>Illustrator</span><span>Basic</span></div>
+        </div></div>
+        <div><div class="eyebrow">Design competencies</div><div class="skill-list">
+          <div class="skill"><span>Architectural drafting</span><span>Core</span></div><div class="skill"><span>Space planning</span><span>Core</span></div>
+          <div class="skill"><span>3D visualization</span><span>Developing</span></div><div class="skill"><span>Material research</span><span>Core</span></div>
+          <div class="skill"><span>Presentation boards</span><span>Core</span></div><div class="skill"><span>Design research</span><span>Core</span></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="background">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">05 — Background</div><h2 class="serif">Learning &<br>experience.</h2></div><p>Sample entries for layout demonstration. Replace the institution, dates and roles with verified details.</p></div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-date">2024 — 2026 · SAMPLE</div><div><h3>Junior Design Assistant — Studio North</h3><p>Illustrative internship entry: supported concept studies, drawing revisions, material research and presentation preparation under senior team guidance.</p></div></div>
+        <div class="timeline-item"><div class="timeline-date">2021 — 2025 · SAMPLE</div><div><h3>Bachelor of Architecture — Example University</h3><p>Placeholder academic record. Add your actual institution, degree title, graduation year and relevant studio focus.</p></div></div>
+        <div class="timeline-item"><div class="timeline-date">2025 · SAMPLE</div><div><h3>Architectural Visualization Workshop</h3><p>Example short course covering modelling workflow, lighting fundamentals and visual presentation.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visual-notes">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">06 — Visual references</div><h2 class="serif">Spaces that<br>inspire.</h2></div><p>Architectural and interior photography used as visual references for this sample portfolio.</p></div>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Minimal warm interior with natural materials">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Contemporary living room with large windows">
+        <div><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85" alt="Modern house architecture"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Interior design detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <div class="eyebrow">07 — Contact</div>
+          <h2>Have a project or an opportunity in mind?</h2>
+          <p>I’m open to learning opportunities, studio collaborations and junior-level architectural roles. Let’s start a conversation.</p>
+          <div class="contact-links">
+            <a href="mailto:meftahul.islam@example.com">meftahul.islam@example.com ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn profile — add your URL ↗</a>
+            <a href="https://www.behance.net/" target="_blank" rel="noopener">Behance portfolio — add your URL ↗</a>
+            <a href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener">WhatsApp — replace with your number ↗</a>
+          </div>
+        </div>
+        <a class="btn" href="mailto:meftahul.islam@example.com">Send an email <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Meftahul Islam · Sample portfolio</span><span>Thoughtful spaces. Clear ideas.</span><span><a href="#top">Back to top ↑</a></span></div></footer>
+<div class="sample-banner"><b>DEMO PROFILE</b> · Replace all sample details before publishing</div>
+</body>
+</html>
